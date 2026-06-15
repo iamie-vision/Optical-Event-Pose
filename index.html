@@ -288,7 +288,24 @@
         <div class="content has-text-justified">
           <!-- TODO: Replace with your paper abstract -->
           <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin ullamcorper tellus sed ante aliquam tempus. Etiam porttitor urna feugiat nibh elementum, et tempor dolor mattis. Donec accumsan enim augue, a vulputate nisi sodales sit amet. Proin bibendum ex eget mauris cursus euismod nec et nibh. Maecenas ac gravida ante, nec cursus dui. Vivamus purus nibh, placerat ac purus eget, sagittis vestibulum metus. Sed vestibulum bibendum lectus gravida commodo. Pellentesque auctor leo vitae sagittis suscipit.
+            Accurate 6-DoF pose estimation of uncooperative spacecraft is essential for on-orbit servicing, 
+            active debris removal, and autonomous rendezvous. Event cameras provide high temporal resolution 
+            and high dynamic range, making them suitable for spacecraft perception under rapid relative motion 
+            and challenging illumination. However, most existing event-based methods convert asynchronous events 
+            into frame-like representations and then apply conventional image-based pose estimation pipelines, 
+            which weakens the continuous motion information encoded in event streams. In this paper, we propose 
+            an optical flow-guided event-based pose estimation framework for uncooperative spacecraft. The key 
+            idea is to exploit optical flow as a motion-guided intermediate representation that bridges event-level 
+            motion perception and target-level pose estimation. Specifically, we develop a self-supervised joint 
+            estimation scheme to recover dense optical flow and target linear and angular velocities from event 
+            streams by coupling event contrast maximization, flow-motion consistency, and spatial smoothness 
+            constraints. The estimated target velocity is used for pose propagation, while two-view geometric 
+            observations provide complementary relative pose constraints. These components are fused through 
+            a filtering-based state estimation module to improve temporal consistency and reduce drift. 
+            In addition, a bounding-box-guided correction is introduced to refine lateral translation 
+            in the image plane while preserving depth and rotation. Experiments on the SPADES benchmark 
+            demonstrate that the proposed method achieves superior pose accuracy. Zero-shot validation 
+            on real testbed data further confirms its robustness and practical potential.
           </p>
         </div>
       </div>
